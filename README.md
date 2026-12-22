@@ -198,7 +198,7 @@ Windows CMD 下可改用 `scripts\npm.cmd`（例如 `scripts\npm.cmd test`）。
 
 ## 许可与致谢
 
-- 本项目：MIT License。
+- 本项目：MITNC-1.0。
 - 部分设计与逻辑参考 `dsh-zotero`（MIT，Copyright (c) 2025 Wenjie Xu），固定 commit `0ad6f59e3943afc82418360dbcc8dd8cb7e11ede`。完整声明见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
 
 ## 参考文档
